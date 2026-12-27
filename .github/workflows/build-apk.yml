@@ -15,7 +15,6 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: android-actions/setup-android@v3
       - name: Ekstrak ZIP bila perlu dan cek www
         run: |
           if [ ! -f www/index.html ] && [ -f tetris-bot.zip ]; then
